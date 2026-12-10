@@ -39,6 +39,10 @@ java Server
 
 java Client
 
+## 📸 Application Preview
+
+![Java ChatApp](chatapp.png)
+
 👩‍💻 Developer
 
 Payal Yadav
